@@ -3,6 +3,12 @@
 <!-- markdownlint-disable MD033 -->
 This file will be used to document notable changes
 
+## 2026-12-27
+
+### Changed
+
+- Updated to Hayabusa 4.6.1
+
 ## 2026-12-25
 
 ### Changed
